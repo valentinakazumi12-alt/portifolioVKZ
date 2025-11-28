@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Valentina Kazumi Zottich</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/a2e0e6ad4a.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: #ffffff;
+            color: #333;
+            opacity: 0;
+            animation: fadeInPage 1.2s forwards ease-out;
+        }
+
+        @keyframes fadeInPage {
+            to { opacity: 1; }
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #e6e6e6;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        /* LOGO */
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #b084cc;
+            letter-spacing: 2px;
+            transition: transform 0.3s;
+        }
+
+        .logo:hover {
+            transform: scale(1.07);
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #b084cc;
+            font-weight: 500;
+            transition: color 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            color: #8e6ab8;
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            text-align: center;
+            padding: 80px 20px;
+            animation: fadeUp 1.2s ease forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .section {
+            padding: 60px 40px;
+            max-width: 900px;
+            margin: auto;
+            opacity: 0;
+            animation: fadeUp 1.2s forwards;
+            animation-delay: 0.3s;
+        }
+
+        .section h3 {
+            color: #b084cc;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        /* Cards do portfólio */
+        .portfolio-grid {
+            display: grid;
+            gap: 20px;
+        }
+
+        .portfolio-item {
+            background: #f6f2fb;
+            border-left: 6px solid #b084cc;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .portfolio-item:hover {
+            transform: translateX(6px);
+            background: #f0e6ff;
+        }
+
+        .skills {
+            display: grid;
+            gap: 20px;
+        }
+
+        .skill-item {
+            background: #f6f2fb;
+            border-left: 6px solid #b084cc;
+            padding: 15px;
+            border-radius: 6px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .skill-item:hover {
+            transform: translateX(6px);
+            background: #f0e6ff;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f8f8;
+            color: #777;
+            margin-top: 40px;
+            border-top: 1px solid #eee;
+            animation: fadeUp 1.2s ease forwards;
+            opacity: 0;
+            animation-delay: 0.5s;
+        }
+
+        .icon {
+            color: #b084cc;
+            margin-right: 10px;
+        }
+    </style>
+
+</head>
+<body>
+
+    <header>
+        <div class="logo">VKZ</div>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#skills">Habilidades</a>
+            <a href="#portfolio">Portfólio</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Bem-vindo ao meu Portfólio!</h2>
+        <p>Sou Valentina, estudante de Multimídia no Senac SBC. Criativa, apaixonada por trabalhos em grupo e por transformar ideias em projetos visuais.</p>
+    </section>
+
+    <section id="sobre" class="section">
+        <h3><i class="fas fa-user icon"></i>Sobre mim</h3>
+        <p>Atualmente curso Multimídia no Senac São Bernardo do Campo. Tenho paixão por criação visual, edição de vídeo e design.  
+        Gosto muito de trabalhar em equipe, explorar ferramentas criativas e aprender novas mídias.</p>
+    </section>
+
+    <section id="skills" class="section">
+        <h3><i class="fas fa-star icon"></i>Habilidades</h3>
+        <div class="skills">
+            <div class="skill-item">Edição de vídeo (Premiere, CapCut, etc.)</div>
+            <div class="skill-item">Photoshop e criação visual</div>
+            <div class="skill-item">Ferramentas Adobe</div>
+            <div class="skill-item">Criatividade e trabalho em grupo</div>
+        </div>
+    </section>
+
+    <!-- NOVA SEÇÃO DE PORTFÓLIO -->
+    <section id="portfolio" class="section">
+        <h3><i class="fas fa-folder-open icon"></i>Portfólio</h3>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-item">
+                <h4 style="color:#b084cc; margin-top:0;">BVGJ Emotions – Gestão de Instagram</h4>
+                <p>Participei do projeto BVGJ Emotions, onde cuidei do Instagram, criei posts, selecionei conteúdos e mantive o feed organizado e atraente.</p>
+            </div>
+
+            <div class="portfolio-item">
+                <h4 style="color:#b084cc; margin-top:0;">Edição de Vídeos</h4>
+                <p>Realizei edições de vídeo para projetos escolares e criativos, utilizando Adobe Premiere e outras ferramentas para montar narrativas visuais envolventes.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2025 - Portfólio de Valentina Kazumi Zottich
+    </footer>
+
+</body>
+</html>
